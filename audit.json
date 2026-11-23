@@ -1,21 +1,26 @@
 {
-  "fecha_ejecucion": "2026-11-16T18:16:36",
+  "fecha_ejecucion": "2026-11-23T20:03:00",
   "fuentes_auditadas": 3,
-  "total_eventos": 41,
-  "total_alertas": 17,
+  "total_eventos": 42,
+  "total_alertas": 18,
   "bloqueado": false,
   "detalle_por_fuente": [
     {
-      "fecha_ejecucion": "2026-11-16T18:16:36",
+      "fecha_ejecucion": "2026-11-23T20:03:00",
       "fuente": "teatro_asura",
-      "eventos_recibidos": 2,
-      "eventos_validos": 2,
-      "num_alertas": 2,
+      "eventos_recibidos": 3,
+      "eventos_validos": 3,
+      "num_alertas": 3,
       "num_alertas_graves": 0,
       "alertas": [
         {
           "tipo": "campo_vacio_fecha",
           "evento": "Noche De Impro",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Territorio Impro",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -27,7 +32,7 @@
       "bloqueado": false
     },
     {
-      "fecha_ejecucion": "2026-11-16T18:16:36",
+      "fecha_ejecucion": "2026-11-23T20:03:00",
       "fuente": "club_impro",
       "eventos_recibidos": 3,
       "eventos_validos": 3,
@@ -53,7 +58,7 @@
       "bloqueado": false
     },
     {
-      "fecha_ejecucion": "2026-11-16T18:16:36",
+      "fecha_ejecucion": "2026-11-23T20:03:00",
       "fuente": "atrapalo",
       "eventos_recibidos": 36,
       "eventos_validos": 36,
@@ -72,6 +77,11 @@
         },
         {
           "tipo": "campo_vacio_fecha",
+          "evento": "Voz & Voz",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
           "evento": "Preguntas Frecuentes: un show de respuestas poco corrientes",
           "detalle": "fecha vacía (aviso)"
         },
@@ -82,7 +92,12 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Matching",
+          "evento": "Aquí y ahora y nunca más",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "El más acá del más allá",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -93,16 +108,6 @@
         {
           "tipo": "campo_vacio_fecha",
           "evento": "Jlobo- La Comedia que siempre llega",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "El más acá del más allá",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Impro Jlobo",
           "detalle": "fecha vacía (aviso)"
         },
         {
