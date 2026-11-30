@@ -1,12 +1,12 @@
 {
-  "fecha_ejecucion": "2026-11-23T20:03:00",
+  "fecha_ejecucion": "2026-11-30T21:05:58",
   "fuentes_auditadas": 3,
-  "total_eventos": 42,
+  "total_eventos": 38,
   "total_alertas": 18,
   "bloqueado": false,
   "detalle_por_fuente": [
     {
-      "fecha_ejecucion": "2026-11-23T20:03:00",
+      "fecha_ejecucion": "2026-11-30T21:05:58",
       "fuente": "teatro_asura",
       "eventos_recibidos": 3,
       "eventos_validos": 3,
@@ -32,11 +32,11 @@
       "bloqueado": false
     },
     {
-      "fecha_ejecucion": "2026-11-23T20:03:00",
+      "fecha_ejecucion": "2026-11-30T21:05:58",
       "fuente": "club_impro",
-      "eventos_recibidos": 3,
-      "eventos_validos": 3,
-      "num_alertas": 3,
+      "eventos_recibidos": 5,
+      "eventos_validos": 5,
+      "num_alertas": 5,
       "num_alertas_graves": 0,
       "alertas": [
         {
@@ -51,33 +51,48 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Artylógico",
+          "evento": "Caligrama (Muestra De Alumnos)",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Lo Breve Si Bueno (Muestra De Microteatros De Dramaturgia)",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Artylógico Navideño",
           "detalle": "fecha vacía (aviso)"
         }
       ],
       "bloqueado": false
     },
     {
-      "fecha_ejecucion": "2026-11-23T20:03:00",
+      "fecha_ejecucion": "2026-11-30T21:05:58",
       "fuente": "atrapalo",
-      "eventos_recibidos": 36,
-      "eventos_validos": 36,
-      "num_alertas": 12,
+      "eventos_recibidos": 30,
+      "eventos_validos": 30,
+      "num_alertas": 10,
       "num_alertas_graves": 0,
       "alertas": [
         {
           "tipo": "campo_vacio_fecha",
+          "evento": "Desafina en la Oficina",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Cüá - El show de impro más ganso",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Saudade",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
           "evento": "Al Tran Tran Impro",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "¡Salta! Jam de impro de Modo Impro",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Voz & Voz",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -92,17 +107,7 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Aquí y ahora y nunca más",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "El más acá del más allá",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Manual para crear tu propia secta",
+          "evento": "Cuando seamos viejas",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -113,11 +118,6 @@
         {
           "tipo": "campo_vacio_fecha",
           "evento": "Luis Mi - Improtóxico",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Amiguis",
           "detalle": "fecha vacía (aviso)"
         },
         {
