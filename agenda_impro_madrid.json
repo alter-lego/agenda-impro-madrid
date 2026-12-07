@@ -1,38 +1,5 @@
 [
   {
-    "titulo": "Noche De Impro",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "Teatro Asura",
-    "direccion": "C/ de Abel 1, Madrid",
-    "precio": null,
-    "url_entradas": "https://teatroasura.com/espectaculo/noche-de-impro/",
-    "url_info": "https://teatroasura.com/espectaculo/noche-de-impro/",
-    "fuente": "teatro_asura"
-  },
-  {
-    "titulo": "Territorio Impro",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "Teatro Asura",
-    "direccion": "C/ de Abel 1, Madrid",
-    "precio": null,
-    "url_entradas": "https://teatroasura.com/espectaculo/territorio-impro/",
-    "url_info": "https://teatroasura.com/espectaculo/territorio-impro/",
-    "fuente": "teatro_asura"
-  },
-  {
-    "titulo": "Impropocket2027, Convocatoria",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "Teatro Asura",
-    "direccion": "C/ de Abel 1, Madrid",
-    "precio": null,
-    "url_entradas": "https://teatroasura.com/espectaculo/impropocket2027/",
-    "url_info": "https://teatroasura.com/espectaculo/impropocket2027/",
-    "fuente": "teatro_asura"
-  },
-  {
     "titulo": "Improdimensional",
     "tipo": "show",
     "fecha": "",
@@ -90,7 +57,7 @@
   {
     "titulo": "Corta el Cable Rojo, en Madrid",
     "tipo": "show",
-    "fecha": "03 dic al 10 ene",
+    "fecha": "08 dic al 10 ene",
     "sala": "Pequeño Teatro Gran Vía",
     "direccion": "Madrid",
     "precio": null,
@@ -101,7 +68,7 @@
   {
     "titulo": "Clap",
     "tipo": "show",
-    "fecha": "04 dic al 09 ene",
+    "fecha": "11 dic al 27 feb",
     "sala": "Teatro Sofía",
     "direccion": "Madrid",
     "precio": null,
@@ -110,20 +77,9 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Impro Top Madrid",
-    "tipo": "show",
-    "fecha": "03 dic al 30 ago",
-    "sala": "Collage Madrid",
-    "direccion": "Madrid",
-    "precio": "9€",
-    "url_entradas": "https://www.atrapalo.com/entradas/impro-top-madrid_e4924834/",
-    "url_info": "https://www.atrapalo.com/entradas/impro-top-madrid_e4924834/",
-    "fuente": "atrapalo"
-  },
-  {
     "titulo": "Jamming",
     "tipo": "show",
-    "fecha": "04 dic al 27 feb",
+    "fecha": "11 dic al 27 feb",
     "sala": "Teatro Maravillas",
     "direccion": "Madrid",
     "precio": null,
@@ -132,42 +88,31 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Juegos Nocturnos Impro",
+    "titulo": "Impro Top Madrid",
     "tipo": "show",
-    "fecha": "04 dic al 30 ene",
+    "fecha": "08 dic al",
     "sala": "Collage Madrid",
     "direccion": "Madrid",
     "precio": "9€",
+    "url_entradas": "https://www.atrapalo.com/entradas/impro-top-madrid_e4924834/",
+    "url_info": "https://www.atrapalo.com/entradas/impro-top-madrid_e4924834/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "Juegos Nocturnos Impro",
+    "tipo": "show",
+    "fecha": "12 dic al 31 ene",
+    "sala": "Collage Madrid",
+    "direccion": "Madrid",
+    "precio": "10€",
     "url_entradas": "https://www.atrapalo.com/entradas/juegos-nocturnos-impro_e4924821/",
     "url_info": "https://www.atrapalo.com/entradas/juegos-nocturnos-impro_e4924821/",
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Desafina en la Oficina",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "La Sala de la Impro",
-    "direccion": "Madrid",
-    "precio": "12€",
-    "url_entradas": "https://www.atrapalo.com/entradas/desafina-en-la-oficina_e4948787/",
-    "url_info": "https://www.atrapalo.com/entradas/desafina-en-la-oficina_e4948787/",
-    "fuente": "atrapalo"
-  },
-  {
-    "titulo": "Cüá - El show de impro más ganso",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "Teatro Victoria Madrid",
-    "direccion": "Madrid",
-    "precio": "14€",
-    "url_entradas": "https://www.atrapalo.com/entradas/cua-el-show-de-impro-mas-ganso_e4921624/",
-    "url_info": "https://www.atrapalo.com/entradas/cua-el-show-de-impro-mas-ganso_e4921624/",
-    "fuente": "atrapalo"
-  },
-  {
     "titulo": "Cluedo Impro: Misteriosa muerte en la mansión Malory",
     "tipo": "show",
-    "fecha": "06 dic al 27 dic",
+    "fecha": "19 dic al 27 dic",
     "sala": "La Sala de la Impro",
     "direccion": "Madrid",
     "precio": "12€",
@@ -176,25 +121,47 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Saudade",
+    "titulo": "Batallas de Impro: Las Guerras de Calamburia",
     "tipo": "show",
-    "fecha": "",
+    "fecha": "18 dic al 27 dic",
     "sala": "La Sala de la Impro",
     "direccion": "Madrid",
     "precio": "10€",
-    "url_entradas": "https://www.atrapalo.com/entradas/saudade_e4936212/",
-    "url_info": "https://www.atrapalo.com/entradas/saudade_e4936212/",
+    "url_entradas": "https://www.atrapalo.com/entradas/batallas-de-impro-las-guerras-de-calamburia_e4937673/",
+    "url_info": "https://www.atrapalo.com/entradas/batallas-de-impro-las-guerras-de-calamburia_e4937673/",
     "fuente": "atrapalo"
   },
   {
     "titulo": "ImproCafé Show",
     "tipo": "show",
-    "fecha": "03 dic al 28 ene",
+    "fecha": "10 dic al 28 ene",
     "sala": "La Escalera de Jacob",
     "direccion": "Madrid",
     "precio": null,
     "url_entradas": "https://www.atrapalo.com/entradas/improcafe-show_e4948959/",
     "url_info": "https://www.atrapalo.com/entradas/improcafe-show_e4948959/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "La cocina de Impro",
+    "tipo": "show",
+    "fecha": "13 dic al 27 dic",
+    "sala": "La Escalera de Jacob",
+    "direccion": "Madrid",
+    "precio": null,
+    "url_entradas": "https://www.atrapalo.com/entradas/la-cocina-de-impro_e4948963/",
+    "url_info": "https://www.atrapalo.com/entradas/la-cocina-de-impro_e4948963/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "La fantástica leyenda de Calamburia",
+    "tipo": "show",
+    "fecha": "12 dic al 27 dic",
+    "sala": "La Sala de la Impro",
+    "direccion": "Madrid",
+    "precio": "8€",
+    "url_entradas": "https://www.atrapalo.com/entradas/la-fantastica-leyenda-de-calamburia_e4936384/",
+    "url_info": "https://www.atrapalo.com/entradas/la-fantastica-leyenda-de-calamburia_e4936384/",
     "fuente": "atrapalo"
   },
   {
@@ -209,42 +176,31 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Serie Maniaks",
+    "titulo": "Saudade",
     "tipo": "show",
-    "fecha": "04 dic al 18 dic",
-    "sala": "OFF LATINA",
-    "direccion": "Madrid",
-    "precio": null,
-    "url_entradas": "https://www.atrapalo.com/entradas/serie-maniaks_e4930272/",
-    "url_info": "https://www.atrapalo.com/entradas/serie-maniaks_e4930272/",
-    "fuente": "atrapalo"
-  },
-  {
-    "titulo": "Batallas de Impro: Las Guerras de Calamburia",
-    "tipo": "show",
-    "fecha": "04 dic al 27 dic",
+    "fecha": "",
     "sala": "La Sala de la Impro",
     "direccion": "Madrid",
     "precio": "10€",
-    "url_entradas": "https://www.atrapalo.com/entradas/batallas-de-impro-las-guerras-de-calamburia_e4937673/",
-    "url_info": "https://www.atrapalo.com/entradas/batallas-de-impro-las-guerras-de-calamburia_e4937673/",
+    "url_entradas": "https://www.atrapalo.com/entradas/saudade_e4936212/",
+    "url_info": "https://www.atrapalo.com/entradas/saudade_e4936212/",
     "fuente": "atrapalo"
   },
   {
-    "titulo": "La cocina de Impro",
+    "titulo": "Cüá - El show de impro más ganso",
     "tipo": "show",
-    "fecha": "06 dic al 27 dic",
-    "sala": "La Escalera de Jacob",
+    "fecha": "",
+    "sala": "Teatro Victoria Madrid",
     "direccion": "Madrid",
-    "precio": null,
-    "url_entradas": "https://www.atrapalo.com/entradas/la-cocina-de-impro_e4948963/",
-    "url_info": "https://www.atrapalo.com/entradas/la-cocina-de-impro_e4948963/",
+    "precio": "14€",
+    "url_entradas": "https://www.atrapalo.com/entradas/cua-el-show-de-impro-mas-ganso_e4921624/",
+    "url_info": "https://www.atrapalo.com/entradas/cua-el-show-de-impro-mas-ganso_e4921624/",
     "fuente": "atrapalo"
   },
   {
     "titulo": "PalabrerIA - Bonifacético y Yago Valverde",
     "tipo": "show",
-    "fecha": "04 dic al 11 dic",
+    "fecha": "",
     "sala": "Teatro Escondido Gran Vía",
     "direccion": "Madrid",
     "precio": "12€",
@@ -253,47 +209,36 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "La fantástica leyenda de Calamburia",
+    "titulo": "Serie Maniaks",
     "tipo": "show",
-    "fecha": "05 dic al 26 dic",
-    "sala": "La Sala de la Impro",
-    "direccion": "Madrid",
-    "precio": "8€",
-    "url_entradas": "https://www.atrapalo.com/entradas/la-fantastica-leyenda-de-calamburia_e4936384/",
-    "url_info": "https://www.atrapalo.com/entradas/la-fantastica-leyenda-de-calamburia_e4936384/",
-    "fuente": "atrapalo"
-  },
-  {
-    "titulo": "Impro Impar Show",
-    "tipo": "show",
-    "fecha": "03 dic al 24 dic",
-    "sala": "Axel Hotel Madrid",
-    "direccion": "Madrid",
-    "precio": "10€",
-    "url_entradas": "https://www.atrapalo.com/entradas/impro-impar-show_e4949879/",
-    "url_info": "https://www.atrapalo.com/entradas/impro-impar-show_e4949879/",
-    "fuente": "atrapalo"
-  },
-  {
-    "titulo": "Bajo la alfombra",
-    "tipo": "show",
-    "fecha": "13 dic al 20 dic",
-    "sala": "La Sala de la Impro",
-    "direccion": "Madrid",
-    "precio": "12€",
-    "url_entradas": "https://www.atrapalo.com/entradas/bajo-la-alfombra_e4945214/",
-    "url_info": "https://www.atrapalo.com/entradas/bajo-la-alfombra_e4945214/",
-    "fuente": "atrapalo"
-  },
-  {
-    "titulo": "Preguntas Frecuentes: un show de respuestas poco corrientes",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "Teatro de las Aguas",
+    "fecha": "11 dic al 18 dic",
+    "sala": "OFF LATINA",
     "direccion": "Madrid",
     "precio": null,
-    "url_entradas": "https://www.atrapalo.com/entradas/preguntas-frecuentes-un-show-de-respuestas-poco-corrientes_e4956386/",
-    "url_info": "https://www.atrapalo.com/entradas/preguntas-frecuentes-un-show-de-respuestas-poco-corrientes_e4956386/",
+    "url_entradas": "https://www.atrapalo.com/entradas/serie-maniaks_e4930272/",
+    "url_info": "https://www.atrapalo.com/entradas/serie-maniaks_e4930272/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "Barbu2 Impro",
+    "tipo": "show",
+    "fecha": "19 dic al 23 ene",
+    "sala": "Collage Madrid",
+    "direccion": "Madrid",
+    "precio": "12€",
+    "url_entradas": "https://www.atrapalo.com/entradas/barbu2-impro_e4916574/",
+    "url_info": "https://www.atrapalo.com/entradas/barbu2-impro_e4916574/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "Profluencers",
+    "tipo": "show",
+    "fecha": "",
+    "sala": "La Sala de la Impro",
+    "direccion": "Madrid",
+    "precio": "13€",
+    "url_entradas": "https://www.atrapalo.com/entradas/profluencers_e4939094/",
+    "url_info": "https://www.atrapalo.com/entradas/profluencers_e4939094/",
     "fuente": "atrapalo"
   },
   {
@@ -308,25 +253,47 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Barbu2 Impro",
+    "titulo": "Voz & Voz",
     "tipo": "show",
-    "fecha": "05 dic al 19 dic",
-    "sala": "Collage Madrid",
+    "fecha": "",
+    "sala": "Abonavida",
     "direccion": "Madrid",
-    "precio": "10€",
-    "url_entradas": "https://www.atrapalo.com/entradas/barbu2-impro_e4916574/",
-    "url_info": "https://www.atrapalo.com/entradas/barbu2-impro_e4916574/",
+    "precio": "4€",
+    "url_entradas": "https://www.atrapalo.com/entradas/voz-voz_e4878322/",
+    "url_info": "https://www.atrapalo.com/entradas/voz-voz_e4878322/",
     "fuente": "atrapalo"
   },
   {
     "titulo": "Impropios Airlines",
     "tipo": "show",
-    "fecha": "05 dic al 19 dic",
+    "fecha": "12 dic al 19 dic",
     "sala": "SOJO Laboratorio teatral",
     "direccion": "Madrid",
     "precio": "10€",
     "url_entradas": "https://www.atrapalo.com/entradas/impropios-airlines_e4876815/",
     "url_info": "https://www.atrapalo.com/entradas/impropios-airlines_e4876815/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "Bajo la alfombra",
+    "tipo": "show",
+    "fecha": "13 dic al 20 dic",
+    "sala": "La Sala de la Impro",
+    "direccion": "Madrid",
+    "precio": "12€",
+    "url_entradas": "https://www.atrapalo.com/entradas/bajo-la-alfombra_e4945214/",
+    "url_info": "https://www.atrapalo.com/entradas/bajo-la-alfombra_e4945214/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "Impro Impar Show",
+    "tipo": "show",
+    "fecha": "10 dic al 17 dic",
+    "sala": "Axel Hotel Madrid",
+    "direccion": "Madrid",
+    "precio": "10€",
+    "url_entradas": "https://www.atrapalo.com/entradas/impro-impar-show_e4949879/",
+    "url_info": "https://www.atrapalo.com/entradas/impro-impar-show_e4949879/",
     "fuente": "atrapalo"
   },
   {
@@ -341,17 +308,6 @@
     "fuente": "atrapalo"
   },
   {
-    "titulo": "Cuando seamos viejas",
-    "tipo": "show",
-    "fecha": "",
-    "sala": "La Escalera de Jacob",
-    "direccion": "Madrid",
-    "precio": null,
-    "url_entradas": "https://www.atrapalo.com/entradas/cuando-seamos-viejas_e4957366/",
-    "url_info": "https://www.atrapalo.com/entradas/cuando-seamos-viejas_e4957366/",
-    "fuente": "atrapalo"
-  },
-  {
     "titulo": "Karaoke - Impro Show Musical",
     "tipo": "show",
     "fecha": "13 dic al 06 ene",
@@ -360,6 +316,17 @@
     "precio": "10€",
     "url_entradas": "https://www.atrapalo.com/entradas/karaoke-impro-show-musical_e4956728/",
     "url_info": "https://www.atrapalo.com/entradas/karaoke-impro-show-musical_e4956728/",
+    "fuente": "atrapalo"
+  },
+  {
+    "titulo": "Cuando seamos viejas",
+    "tipo": "show",
+    "fecha": "",
+    "sala": "La Escalera de Jacob",
+    "direccion": "Madrid",
+    "precio": null,
+    "url_entradas": "https://www.atrapalo.com/entradas/cuando-seamos-viejas_e4957366/",
+    "url_info": "https://www.atrapalo.com/entradas/cuando-seamos-viejas_e4957366/",
     "fuente": "atrapalo"
   },
   {
@@ -376,7 +343,7 @@
   {
     "titulo": "La Impro de mi vida, en Huertas",
     "tipo": "show",
-    "fecha": "06 dic al 19 dic",
+    "fecha": "09 dic al 30 ene",
     "sala": "La Parroquia del Humor",
     "direccion": "Madrid",
     "precio": null,

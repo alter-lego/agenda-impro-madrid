@@ -1,38 +1,12 @@
 {
-  "fecha_ejecucion": "2026-11-30T21:05:58",
-  "fuentes_auditadas": 3,
-  "total_eventos": 38,
-  "total_alertas": 18,
+  "fecha_ejecucion": "2026-12-07T21:39:51",
+  "fuentes_auditadas": 2,
+  "total_eventos": 35,
+  "total_alertas": 16,
   "bloqueado": false,
   "detalle_por_fuente": [
     {
-      "fecha_ejecucion": "2026-11-30T21:05:58",
-      "fuente": "teatro_asura",
-      "eventos_recibidos": 3,
-      "eventos_validos": 3,
-      "num_alertas": 3,
-      "num_alertas_graves": 0,
-      "alertas": [
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Noche De Impro",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Territorio Impro",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Impropocket2027, Convocatoria",
-          "detalle": "fecha vacía (aviso)"
-        }
-      ],
-      "bloqueado": false
-    },
-    {
-      "fecha_ejecucion": "2026-11-30T21:05:58",
+      "fecha_ejecucion": "2026-12-07T21:39:51",
       "fuente": "club_impro",
       "eventos_recibidos": 5,
       "eventos_validos": 5,
@@ -68,21 +42,16 @@
       "bloqueado": false
     },
     {
-      "fecha_ejecucion": "2026-11-30T21:05:58",
+      "fecha_ejecucion": "2026-12-07T21:39:51",
       "fuente": "atrapalo",
       "eventos_recibidos": 30,
       "eventos_validos": 30,
-      "num_alertas": 10,
+      "num_alertas": 11,
       "num_alertas_graves": 0,
       "alertas": [
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Desafina en la Oficina",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Cüá - El show de impro más ganso",
+          "evento": "Al Tran Tran Impro",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -92,12 +61,22 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Al Tran Tran Impro",
+          "evento": "Cüá - El show de impro más ganso",
           "detalle": "fecha vacía (aviso)"
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Preguntas Frecuentes: un show de respuestas poco corrientes",
+          "evento": "PalabrerIA - Bonifacético y Yago Valverde",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Profluencers",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Voz & Voz",
           "detalle": "fecha vacía (aviso)"
         },
         {
