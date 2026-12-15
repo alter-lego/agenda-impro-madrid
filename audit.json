@@ -1,16 +1,37 @@
 {
-  "fecha_ejecucion": "2026-12-07T21:39:51",
-  "fuentes_auditadas": 2,
-  "total_eventos": 35,
-  "total_alertas": 16,
+  "fecha_ejecucion": "2026-12-15T04:50:57",
+  "fuentes_auditadas": 3,
+  "total_eventos": 37,
+  "total_alertas": 22,
   "bloqueado": false,
   "detalle_por_fuente": [
     {
-      "fecha_ejecucion": "2026-12-07T21:39:51",
+      "fecha_ejecucion": "2026-12-15T04:50:57",
+      "fuente": "teatro_asura",
+      "eventos_recibidos": 2,
+      "eventos_validos": 2,
+      "num_alertas": 2,
+      "num_alertas_graves": 0,
+      "alertas": [
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Territorio Impro",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Impropocket2027, Convocatoria",
+          "detalle": "fecha vacía (aviso)"
+        }
+      ],
+      "bloqueado": false
+    },
+    {
+      "fecha_ejecucion": "2026-12-15T04:50:57",
       "fuente": "club_impro",
-      "eventos_recibidos": 5,
-      "eventos_validos": 5,
-      "num_alertas": 5,
+      "eventos_recibidos": 3,
+      "eventos_validos": 3,
+      "num_alertas": 3,
       "num_alertas_graves": 0,
       "alertas": [
         {
@@ -25,16 +46,6 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Caligrama (Muestra De Alumnos)",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
-          "evento": "Lo Breve Si Bueno (Muestra De Microteatros De Dramaturgia)",
-          "detalle": "fecha vacía (aviso)"
-        },
-        {
-          "tipo": "campo_vacio_fecha",
           "evento": "Artylógico Navideño",
           "detalle": "fecha vacía (aviso)"
         }
@@ -42,13 +53,18 @@
       "bloqueado": false
     },
     {
-      "fecha_ejecucion": "2026-12-07T21:39:51",
+      "fecha_ejecucion": "2026-12-15T04:50:57",
       "fuente": "atrapalo",
-      "eventos_recibidos": 30,
-      "eventos_validos": 30,
-      "num_alertas": 11,
-      "num_alertas_graves": 0,
+      "eventos_recibidos": 32,
+      "eventos_validos": 32,
+      "num_alertas": 17,
+      "num_alertas_graves": 4,
       "alertas": [
+        {
+          "tipo": "fecha_pasada",
+          "evento": "Los Gilipollas",
+          "detalle": "fecha_inicio detectada: 2026-01-23 (anterior a hoy 2026-12-15)"
+        },
         {
           "tipo": "campo_vacio_fecha",
           "evento": "Al Tran Tran Impro",
@@ -56,7 +72,7 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Saudade",
+          "evento": "Impropios Airlines",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -65,8 +81,13 @@
           "detalle": "fecha vacía (aviso)"
         },
         {
-          "tipo": "campo_vacio_fecha",
+          "tipo": "fecha_pasada",
           "evento": "PalabrerIA - Bonifacético y Yago Valverde",
+          "detalle": "fecha_inicio detectada: 2026-01-15 (anterior a hoy 2026-12-15)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Bajo la alfombra",
           "detalle": "fecha vacía (aviso)"
         },
         {
@@ -76,8 +97,13 @@
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Voz & Voz",
+          "evento": "Impro Impar Show",
           "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "fecha_pasada",
+          "evento": "Aquí y ahora y nunca más",
+          "detalle": "fecha_inicio detectada: 2026-01-07 (anterior a hoy 2026-12-15)"
         },
         {
           "tipo": "campo_vacio_fecha",
@@ -95,13 +121,28 @@
           "detalle": "fecha vacía (aviso)"
         },
         {
+          "tipo": "fecha_pasada",
+          "evento": "La Impro de mi vida, en Huertas",
+          "detalle": "fecha_inicio detectada: 2026-01-10 (anterior a hoy 2026-12-15)"
+        },
+        {
           "tipo": "campo_vacio_fecha",
-          "evento": "Luis Mi - Improtóxico",
+          "evento": "Espacios contiguos",
           "detalle": "fecha vacía (aviso)"
         },
         {
           "tipo": "campo_vacio_fecha",
-          "evento": "Todo puede pasar",
+          "evento": "Impro In, Todo o Nada",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "La Maleta",
+          "detalle": "fecha vacía (aviso)"
+        },
+        {
+          "tipo": "campo_vacio_fecha",
+          "evento": "Amiguis",
           "detalle": "fecha vacía (aviso)"
         }
       ],
